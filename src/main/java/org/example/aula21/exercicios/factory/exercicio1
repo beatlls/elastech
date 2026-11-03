@@ -1,0 +1,6 @@
+Questão 1. Explique com suas palavras qual problema o Factory resolve. O
+que aconteceria se os ifs que decidem qual objeto criar ficassem
+espalhados pelo main e por outras partes do programa, e depois surgisse um
+tipo novo?
+R: Ele elimina o uso excessivo de new e if/else, além de facilitar a expansão de um código, sem mexer no que já está pronto e quebrar o resto da aplicação.
+O código ia quebrar e seria mais complicado de organizar e arrumar, do que já implementando factory em sua criação.

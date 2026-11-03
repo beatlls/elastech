@@ -1,0 +1,5 @@
+Questão 2. O método da fábrica normalmente devolve o objeto criado com qual tipo?
+• a) O tipo da classe concreta (ex.: Cachorro)
+• b) O tipo da interface (ex.: Animal) **X**
+• c) String
+• d) Não devolve nada (void)

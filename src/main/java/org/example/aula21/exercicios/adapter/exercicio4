@@ -1,0 +1,4 @@
+Seu sistema precisa usar uma classe de pagamento de outra empresa, mas ela
+não implementa a sua interface. Por que não dá para simplesmente escrever
+implements na classe dela? O que você faz no lugar?
+R: Porque não é possível modificar o código-fonte de uma biblioteca externa. Uso o Adapter.

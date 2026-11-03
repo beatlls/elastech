@@ -1,0 +1,5 @@
+Questão 5. Em um Adapter, onde fica a tradução (por exemplo, a conversão de dólar para real)?
+• a) Na classe de fora
+• b) Na interface
+• c) No método implementado da interface, dentro do adapter **X**
+• d) No main, antes de chamar o método
